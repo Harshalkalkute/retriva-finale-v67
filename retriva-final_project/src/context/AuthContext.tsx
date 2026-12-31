@@ -276,7 +276,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       // Check if email confirmation is required
       const requiresConfirmation = Boolean(data.user && !data.session);
 
-      if (data.user) {
+       if (data.user && data.session) {
         setUser(data.user);
         if (data.session) setSession(data.session);
         // Automatically create and sync profile
